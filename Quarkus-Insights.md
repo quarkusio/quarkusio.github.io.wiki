@@ -1,4 +1,14 @@
-This page describes how participation in a Quarkus Insights episode works:
+# Overview
+
+Quarkus Insights is a [youtube live channel](https://youtube.com/quarkusio/live) that currently are hosted by Emmanuel Bernard and Max Rydahl Andersen.
+
+We use github issues with label "insights" to suggest and find ideas on future topics.
+
+Go to [insights ideas issue list](https://github.com/quarkusio/quarkusio.github.io/issues?q=is%3Aopen+label%3Ainsights+sort%3Areactions-%2B1-desc) and vote-up or suggest new ideas.
+
+## Participation
+
+This section describes how participation in a Quarkus Insights episode works:
 
 The format of the Quarkus video cast with a interviewee is as follows:
 
