@@ -1,0 +1,42 @@
+This page describes how participation in a Quarkus Insights episode works:
+
+The format of the Quarkus video cast with a interviewee is as follows:
+
+For Quarkus technology focused interview:
+- deep dive (we want tech content and/or understanding of why)
+- can mean long (1h) but might be shorter
+- Emmanuel and Max interviews you on a given subject
+
+For Quarkus contributor/user focused interview:
+- understanding of why and how - deep dive where it makes sense 
+- can mean long (1h) but might be shorter
+- Emmanuel and Max interviews you on your involvement and usage of Quarkus
+
+The objective for the listener is:
+- understand the technology or the usage
+- see hands-on usage (live coding sessions)
+- be ready to go use it in its app
+- (optionally) get live questions answered
+
+The objective for us:
+- keep Quarkus users engaged
+- disseminate technology not yet known to our listeners
+
+Come prepared:
+- we will discuss the skeleton of the interview
+- if with a demo, come with that demo ready as we will pop in and out of code to show people how to use things
+
+Structure of the interview:
+- Who are you
+- Technology X in 2 mins
+- Some context into why it is useful for people
+- Concretely how to use it
+- Musing and conversations on various features during conversation/discussion
+- under the cover: how are things done to make this happen
+- More info
+
+What you need:
+- Skype 
+- Be confident in your technology to do a live demo
+    - work it a bit so you are cutting to the essential bits
+- Trust us it will be awesome
