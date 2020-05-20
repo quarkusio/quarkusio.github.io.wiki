@@ -47,6 +47,7 @@ Structure of the interview:
 
 What you need:
 - Skype 
+- Use light theme (not dark mode) as watching video on the go makes dark mode unreadable.
 - Be confident in your technology to do a live demo
     - work it a bit so you are cutting to the essential bits
 - Trust us it will be awesome
