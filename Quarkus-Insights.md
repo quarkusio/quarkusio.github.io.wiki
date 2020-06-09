@@ -6,6 +6,15 @@ We use github issues with label "insights" to suggest and find ideas on future t
 
 Go to [insights ideas issue list](https://github.com/quarkusio/quarkusio.github.io/issues?q=is%3Aopen+label%3Ainsights+sort%3Areactions-%2B1-desc) and vote-up or suggest new ideas.
 
+## Materials and requirements
+
+- Skype (we will record your video and screenshare with it)
+- Connect with Max on Skype
+- Use light theme (not dark mode) as watching video on the go makes dark mode unreadable.
+- Use wired Ethernet or very stable Wifi
+- use headphones
+- ideally, use a good microphone and make sure to select it in Skype
+
 ## Participation
 
 This section describes how participation in a Quarkus Insights episode works:
@@ -45,9 +54,7 @@ Structure of the interview:
 - under the cover: how are things done to make this happen
 - More info
 
-What you need:
-- Skype 
-- Use light theme (not dark mode) as watching video on the go makes dark mode unreadable.
+Otherwise
 - Be confident in your technology to do a live demo
     - work it a bit so you are cutting to the essential bits
 - Trust us it will be awesome
