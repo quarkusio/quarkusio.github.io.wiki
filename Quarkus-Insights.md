@@ -8,8 +8,7 @@ Go to [insights ideas issue list](https://github.com/quarkusio/quarkusio.github.
 
 ## Materials and requirements
 
-- Skype (we will record your video and screenshare with it)
-- Connect with Max on Skype
+- Browser (we use restream.io to stream and host guests, we will send you a link to connect to)
 - Use light theme (not dark mode) as watching video on the go makes dark mode unreadable.
 - Use wired Ethernet or very stable Wifi
 - use headphones
