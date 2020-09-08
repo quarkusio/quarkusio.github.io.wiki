@@ -1,7 +1,7 @@
 Check list if you are being a host for quarkus insights via restream.io:
 
 Pre-requsite:
- - Get credentials for restream.io from @maxandersen
+ - Get credentials for quarkusio user at restream.io from @maxandersen
 
 Steps before show:
  - open https://restream.io/chat either use webbrowser or desktop. This needs to run during the stream to have chat analytics and relay bot working.
