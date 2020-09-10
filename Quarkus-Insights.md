@@ -6,6 +6,8 @@ We use github issues with label "insights" to suggest and find ideas on future t
 
 Go to [insights ideas issue list](https://github.com/quarkusio/quarkusio.github.io/issues?q=is%3Aopen+label%3Ainsights+sort%3Areactions-%2B1-desc) and vote-up or suggest new ideas.
 
+We use this [project board](https://github.com/orgs/quarkusio/projects/8) for the immediate planning.
+
 ## Materials and requirements
 
 - Browser (we use restream.io to stream and host guests, we will send you a link to connect to)
