@@ -12,7 +12,7 @@ Go to [insights ideas issue list](https://github.com/quarkusio/quarkusio.github.
 - Use light theme (not dark mode) as watching video on the go makes dark mode unreadable.
 - Use wired Ethernet or very stable Wifi
 - use headphones
-- ideally, use a good microphone and make sure to select it in Skype
+- ideally, use a good microphone and make sure to select it as audio input 
 
 ## Participation
 
