@@ -1,6 +1,6 @@
 # Overview
 
-Quarkus Insights is a [youtube live channel](https://youtube.com/quarkusio/live) that currently are hosted by Emmanuel Bernard and Max Rydahl Andersen.
+Quarkus Insights is a [youtube live channel](https://youtube.com/quarkusio/live) that currently are hosted by Emmanuel, Max, Georgios and Jason
 
 We use github issues with label "insights" to suggest and find ideas on future topics.
 
